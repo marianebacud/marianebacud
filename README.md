@@ -1,7 +1,9 @@
 # Hi there! I'm Mariane 👋
 
 🎓 Software Engineering Technology Student at Centennial College 
+
 🎓 Bachelor of Science in Psychology Graduate 
+
 📍 Toronto, Ontario, Canada
 
 ## 👩‍💻 About Me
